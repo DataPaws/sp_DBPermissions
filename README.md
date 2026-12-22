@@ -18,10 +18,10 @@ permissions.
 
 You can specify the following for @Output:
 ```
-		CreateOnly 	- Returns scripts to create both the database principal and grant database permissions
-		DropOnly 	- Returns scripts to drop database permissions
-		ScriptsOnly - Returns drop and create scripts
-		Report 		- Returns one output with one row per principal and a comma delimited list of roles the principal is a member of and a comma delimited list of the individual permissions they have.
+CreateOnly 	- Returns scripts to create both the database principal and grant database permissions
+DropOnly 	- Returns scripts to drop database permissions
+ScriptsOnly - Returns drop and create scripts
+Report 		- Returns one output with one row per principal and a comma delimited list of roles the principal is a member of and a comma delimited list of the individual permissions they have.
 ```
 ```
 Parameters:
